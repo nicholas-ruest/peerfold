@@ -1,0 +1,575 @@
+[peerfold] inventory
+inventory: 22 crates, 2248 Rust lines, 42 Rust tests, 25 ADRs, 10 contexts
+[peerfold] format
+[peerfold] strict clippy
+    Checking peer-zerobus v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-zerobus)
+    Checking peer-lifecycle v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-lifecycle)
+    Checking peer-contract v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-contract)
+    Checking peer-qvm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-qvm)
+    Checking peer-history v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-history)
+    Checking peer-cost v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cost)
+    Checking peer-channel v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-channel)
+    Checking peer-ruvfann v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ruvfann)
+    Checking peer-catalog v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-catalog)
+    Checking peer-sublinear v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sublinear)
+    Checking peer-cloudflare v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cloudflare)
+    Checking peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+    Checking peer-receipt v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-receipt)
+    Checking peer-simulation v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-simulation)
+    Checking peer-manifest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-manifest)
+    Checking peer-ingest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ingest)
+    Checking peer-sensitivity v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sensitivity)
+    Checking peer-export v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-export)
+    Checking peer-selector v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-selector)
+    Checking peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+    Checking peer-benchmark v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-benchmark)
+    Checking peer-wasm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-wasm)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.79s
+[peerfold] tests
+   Compiling peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+   Compiling peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+   Compiling peer-benchmark v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-benchmark)
+   Compiling peer-wasm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-wasm)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.70s
+     Running unittests src/lib.rs (target/debug/deps/peer_app-918d1bc4d82b5e09)
+
+running 3 tests
+test tests::all_integrations_execute ... ok
+test tests::invalid_import_preserves_previous_at_caller_boundary ... ok
+test tests::demo_builds_exportable_compilation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/peer_app-eeab979647b6eaf3)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/evidence_boundaries.rs (target/debug/deps/evidence_boundaries-c7620994c86b11b6)
+
+running 3 tests
+test foreign_simulation_finding_rejects_without_changing_receipt ... ok
+test exported_pack_binds_rust_owned_simulation_findings ... ok
+test receipt_and_pack_bind_all_six_integration_contributions ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_aws-5d118f4ff359fba7)
+
+running 1 test
+test tests::unknown_predicate_rejects ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/peer_benchmark-9945d2a1c904f707)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/benchmark_contract.rs (target/debug/deps/benchmark_contract-9542a6db872777c1)
+
+running 3 tests
+test benchmark_uses_calibration_and_disjoint_held_out_evidence ... ok
+test benchmark_reports_all_six_removal_ablations ... ok
+test benchmark_abstains_on_invalid_quality_and_replays_exactly ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_catalog-4f2ac4e087f9e450)
+
+running 2 tests
+test tests::dedupes_identity ... ok
+test tests::conflicting_peer_identity_is_not_overwritten ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_channel-1ae2951e8b9f0e76)
+
+running 1 test
+test tests::duplicates_discount ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_cloudflare-4ccd65c5e72a73d8)
+
+running 1 test
+test tests::empty_artifact_commit_rejects ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_contract-ba8cdcdd41e6a4c1)
+
+running 2 tests
+test tests::budget_fails_closed ... ok
+test tests::aggregate_rejects_invalid_budget_transition ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_cost-d98a3195789468c2)
+
+running 2 tests
+test tests::failed_reservation_preserves_remaining_budget ... ok
+test tests::includes_every_repair ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_export-88048b64831a3ab1)
+
+running 2 tests
+test tests::abstained_export_rejects ... ok
+test tests::ready_pack_verifies_receipt_shape ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_history-6d251dffad88fc24)
+
+running 2 tests
+test tests::native_event_wins ... ok
+test tests::duplicate_identity_is_rejected_without_mutation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_ingest-5007dbbd51ff50f6)
+
+running 1 test
+test tests::rejects_unknown ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_lifecycle-04a85ac3fe05b100)
+
+running 1 test
+test tests::skips_rejected ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_manifest-4a97c1850b10b280)
+
+running 1 test
+test tests::stable_sort ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_qvm-cf912d7af6c6df20)
+
+running 2 tests
+test tests::short_manifest_rejects ... ok
+test tests::partition_keeps_overlap_buffer ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_receipt-8de002f8f1b698b5)
+
+running 2 tests
+test tests::malformed_digest_rejects ... ok
+test tests::conflicting_receipt_does_not_overwrite_ledger ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_ruvfann-c99bb97988e8c8c1)
+
+running 3 tests
+test tests::lower_influence_improves_retention ... ok
+test tests::zero_epoch_is_rejected ... ok
+test tests::dangling_rejects ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_selector-90f88cddb4212255)
+
+running 2 tests
+test tests::never_spends_over_budget ... ok
+test tests::forged_reorder_preserves_original_compilation ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_sensitivity-74bed87723065d7c)
+
+running 2 tests
+test tests::no_changes_abstains ... ok
+test tests::low_quality_map_abstains_instead_of_fabricating_values ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_simulation-7a97a5378543e7a3)
+
+running 2 tests
+test tests::abstention_stays_closed ... ok
+test tests::foreign_outcome_is_rejected ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_sublinear-91a9a841865dd1d4)
+
+running 2 tests
+test tests::overlapping_split_rejects ... ok
+test tests::propagation_is_bounded_and_deterministic ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_wasm-ad6f8abeb92ddea1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/peer_zerobus-1c13bcc7c8de6332)
+
+running 2 tests
+test tests::ambiguous_timeout_is_not_blindly_retried ... ok
+test tests::remote_document_rejects ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_app
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_aws
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_catalog
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_channel
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_cloudflare
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_contract
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_cost
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_export
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_history
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_ingest
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_lifecycle
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_manifest
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_qvm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_receipt
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_ruvfann
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_selector
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_sensitivity
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_simulation
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_sublinear
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_wasm
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests peer_zerobus
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+[peerfold] release
+   Compiling typenum v1.20.1
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.4
+   Compiling itoa v1.0.19
+   Compiling serde_core v1.0.230
+   Compiling thiserror v2.0.21
+   Compiling serde v1.0.230
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.157
+   Compiling generic-array v0.14.7
+   Compiling wasm-bindgen-shared v0.2.130
+   Compiling peer-zerobus v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-zerobus)
+   Compiling unicode-ident v1.0.27
+   Compiling peer-lifecycle v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-lifecycle)
+   Compiling wasm-bindgen v0.2.130
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling digest v0.10.7
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling peer-qvm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-qvm)
+   Compiling peer-contract v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-contract)
+   Compiling peer-history v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-history)
+   Compiling peer-cost v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cost)
+   Compiling peer-channel v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-channel)
+   Compiling peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+   Compiling peer-catalog v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-catalog)
+   Compiling peer-sublinear v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sublinear)
+   Compiling peer-ruvfann v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ruvfann)
+   Compiling peer-cloudflare v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cloudflare)
+   Compiling peer-manifest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-manifest)
+   Compiling peer-simulation v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-simulation)
+   Compiling peer-sensitivity v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sensitivity)
+   Compiling peer-receipt v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-receipt)
+   Compiling peer-ingest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ingest)
+   Compiling peer-selector v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-selector)
+   Compiling peer-export v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-export)
+   Compiling peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+   Compiling console_error_panic_hook v0.1.7
+   Compiling peer-benchmark v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-benchmark)
+   Compiling peer-wasm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-wasm)
+    Finished `release` profile [optimized] target(s) in 5.40s
+[peerfold] docs
+ Documenting peer-zerobus v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-zerobus)
+ Documenting peer-lifecycle v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-lifecycle)
+ Documenting peer-qvm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-qvm)
+ Documenting peer-contract v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-contract)
+    Checking peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+ Documenting peer-sensitivity v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sensitivity)
+ Documenting peer-export v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-export)
+ Documenting peer-manifest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-manifest)
+ Documenting peer-ruvfann v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ruvfann)
+ Documenting peer-channel v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-channel)
+ Documenting peer-cloudflare v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cloudflare)
+ Documenting peer-selector v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-selector)
+ Documenting peer-receipt v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-receipt)
+ Documenting peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+ Documenting peer-cost v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-cost)
+    Checking peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+ Documenting peer-wasm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-wasm)
+ Documenting peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+ Documenting peer-benchmark v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-benchmark)
+ Documenting peer-sublinear v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-sublinear)
+ Documenting peer-simulation v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-simulation)
+ Documenting peer-history v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-history)
+ Documenting peer-catalog v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-catalog)
+ Documenting peer-ingest v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-ingest)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.81s
+   Generated /Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/target/doc/peer_app/index.html and 21 other files
+[peerfold] packages
+warning: manifest has no description, documentation, homepage or repository.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+warning: manifest has no description.
+See https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info.
+[peerfold] forbidden unsafe
+[peerfold] RustSec
+    Fetching advisory database from `https://github.com/RustSec/advisory-db.git`
+      Loaded 1667 security advisories (from /Users/nicholasruest/.cargo/advisory-db)
+    Updating crates.io index
+    Scanning Cargo.lock for vulnerabilities (52 crate dependencies)
+[peerfold] held-out benchmark
+{"baseline_recall":0.3333333333333333,"baseline_violation_rate":0.6666666666666667,"calibrated_quality_threshold":0.35,"calibration":12,"calibration_used":true,"candidate_recall":1.0,"candidate_violation_rate":0.0,"evaluation":36,"false_ready_recommendations":0,"gain":0.6666666666666666,"integration_ablations":{"aws-context-ontology":{"material_delta":1.0,"measure":"grant-controlled topology predicate lost"},"cloudflare-artifacts":{"material_delta":4.0,"measure":"versioned topology commit lost"},"databricks-zerobus":{"material_delta":1.0,"measure":"ambiguous timeout blindly retried"},"quantum-virtual-machine":{"material_delta":1.0,"measure":"unbound topology partition admitted"},"ruv-fann":{"material_delta":1.0,"measure":"dangling influence node admitted"},"sublinear-time-solver":{"material_delta":1.0,"measure":"overlapping evaluation split admitted"}},"invalid_quality_abstention_rate":1.0,"invalid_quality_cases":20,"label_derivation":"authored_held_out_target_vector","replay_mismatches":0,"split_overlap":0,"threshold":0.15,"valid_completion_retention":1.0}
+[peerfold] fresh wasm
+[INFO]: 🎯  Checking for the Wasm target...
+[INFO]: 🌀  Compiling to Wasm...
+   Compiling peer-aws v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-aws)
+   Compiling peer-app v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-app)
+   Compiling peer-wasm v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold/crates/peer-wasm)
+    Finished `release` profile [optimized] target(s) in 0.65s
+[INFO]: ⬇️  Installing wasm-bindgen...
+[INFO]: Optimizing wasm binaries with `wasm-opt`...
+[INFO]: Optional field missing from Cargo.toml: 'description'. This is not necessary, but recommended
+[INFO]: ✨   Done in 1.19s
+[INFO]: 📦   Your wasm pkg is ready to publish at pkg.
+[WARN]: ⚠️   There's a newer version of wasm-pack available, the new version is: 0.15.2, you are using: 0.15.1. To update, navigate to: https://wasm-bindgen.github.io/wasm-pack/installer/
+[peerfold] frontend
+npm warn deprecated eslint@9.39.2: This version is no longer supported. Please see https://eslint.org/version-support for other options.
+
+added 155 packages, and audited 156 packages in 2s
+
+50 packages are looking for funding
+  run `npm fund` for details
+
+13 vulnerabilities (8 moderate, 2 high, 3 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+
+> peerfold@0.1.0 typecheck
+> tsc --noEmit
+
+
+> peerfold@0.1.0 lint
+> eslint src tests --max-warnings 0
+
+
+> peerfold@0.1.0 test
+> vitest run
+
+
+ RUN  v3.1.4 /Users/nicholasruest/Documents/Codex/2026-12-20/daily-github-project-build/work/peerfold
+
+ ✓ src/evidence.test.ts (1 test) 1ms
+ ✓ src/presentation.test.ts (3 tests) 1ms
+
+ Test Files  2 passed (2)
+      Tests  4 passed (4)
+   Start at  21:49:21
+   Duration  269ms (transform 26ms, setup 0ms, collect 25ms, tests 2ms, environment 0ms, prepare 78ms)
+
+
+> peerfold@0.1.0 build
+> vite build
+
+vite v6.3.5 building for production...
+transforming...
+✓ 6 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                           0.51 kB │ gzip:   0.35 kB
+dist/assets/peer_wasm_bg-CuzA3yI5.wasm  290.96 kB │ gzip: 107.85 kB
+dist/assets/index-CwLkRkO-.css            8.91 kB │ gzip:   2.87 kB
+dist/assets/index-D59YChqN.js            12.46 kB │ gzip:   4.90 kB
+✓ built in 60ms
+found 0 vulnerabilities
+[peerfold] animated SVG explainers
+[peerfold] browser journeys
+
+> peerfold@0.1.0 e2e
+> playwright test
+
+[2m[WebServer] [22m(node:14229) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[2m[WebServer] [22m(Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 2 workers
+
+(node:14232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14233) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:14233) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  2 [desktop] › tests/e2e/peerfold.spec.ts:42:1 › compiles and records a Rust-owned simulation finding (1.9s)
+  ✓  3 [desktop] › tests/e2e/peerfold.spec.ts:66:1 › hostile import preserves accepted compilation (161ms)
+  ✓  4 [desktop] › tests/e2e/peerfold.spec.ts:74:1 › tampered restored state is rejected by Rust (191ms)
+  ✓  5 [desktop] › tests/e2e/peerfold.spec.ts:92:1 › keyboard, focus, reduced motion, and responsive overflow stay usable (149ms)
+  ✓  1 [mobile] › tests/e2e/peerfold.spec.ts:42:1 › compiles and records a Rust-owned simulation finding (2.7s)
+  ✓  6 [mobile] › tests/e2e/peerfold.spec.ts:66:1 › hostile import preserves accepted compilation (160ms)
+  ✓  7 [mobile] › tests/e2e/peerfold.spec.ts:74:1 › tampered restored state is rejected by Rust (153ms)
+  ✓  8 [mobile] › tests/e2e/peerfold.spec.ts:92:1 › keyboard, focus, reduced motion, and responsive overflow stay usable (102ms)
+
+  8 passed (4.3s)
+[peerfold] language inventory
+Rust=2248 TypeScript=301 handwritten_runtime_JavaScript_files=0
+[peerfold] PASS
